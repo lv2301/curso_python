@@ -1,0 +1,13 @@
+.env
+.venv/
+
+Files/
+
+**/__pycache__/
+
+
+*.bat
+*.pdf
+*.rar
+*.zip
+*.sqlite3
